@@ -6,7 +6,7 @@ The objective of this project is to identify the business factors associated wit
 
 ---
 
-# Dataset Description
+## Dataset Description
 
 The dataset contains monthly business performance information for multiple retail stores.
 
@@ -145,8 +145,6 @@ Based on the analysis:
 - GitHub
 
 ---
-
-
 
 # Screenshots Included
 
